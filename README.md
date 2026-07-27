@@ -66,8 +66,8 @@
 
 <div align="center">
 
-<img height="165em" src="[https://github-readme-stats.vercel.app/api?username=Aetherion34&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true](https://github-readme-stats-bay-six-26.vercel.app/api?username=Aetherion34&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)" alt="stats"/>
-<img height="165em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Aetherion34&layout=compact&theme=tokyonight](https://github-readme-stats-bay-six-26.vercel.app/api/top-langs/?username=Aetherion34&layout=compact&theme=tokyonight)" alt="top languages"/>
+<img height="165em" src="https://github-readme-stats-bay-six-26.vercel.app/api?username=Aetherion34&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="stats"/>
+<img height="165em" src="https://github-readme-stats-bay-six-26.vercel.app/api/top-langs/?username=Aetherion34&layout=compact&theme=tokyonight" alt="top languages"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aetherion34&theme=tokyonight" alt="streak stats"/>
 
